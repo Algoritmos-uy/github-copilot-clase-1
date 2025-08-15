@@ -1,0 +1,55 @@
+escribe los archivos a ignorar en el archivo .gitignore
+# Ignorar archivos de configuración de IDEs 
+.idea/
+.vscode/
+# Ignorar archivos de sistema
+.DS_Store
+# Ignorar archivos de compilación
+dist/
+build/  
+# Ignorar archivos de dependencias
+node_modules/       
+# Ignorar archivos de logs
+logs/
+*.log   
+# Ignorar archivos temporales
+tmp/
+# Ignorar archivos de entorno
+.env
+# Ignorar archivos de caché
+.cache/
+# Ignorar archivos de documentación generada
+docs/
+# Ignorar archivos de pruebas
+tests/
+# Ignorar archivos de bases de datos locales
+*.sqlite3
+# Ignorar archivos de configuración de paquetes
+package-lock.json
+# Ignorar archivos de configuración de Python
+__pycache__/
+# Ignorar archivos de configuración de Java
+*.class
+# Ignorar archivos de configuración de Python
+*.pyc
+# Ignorar archivos de configuración de Ruby 
+*.gem
+# Ignorar archivos de configuración de Go
+*.go.sum
+# Ignorar archivos de configuración de Rust
+Cargo.lock
+# Ignorar archivos de configuración de PHP
+composer.lock
+# Ignorar archivos de configuración de Docker   
+docker-compose.yml
+# Ignorar archivos de configuración de Kubernetes
+k8s/
+# Ignorar archivos de configuración de Terraform
+terraform.tfstate
+# Ignorar archivos de configuración de Ansible
+ansible.cfg
+# Ignorar archivos de configuración de CI/CD
+.github/
+.gitlab-ci.yml
+# Ignorar archivos de configuración de NPM
+npm-debug.log   
