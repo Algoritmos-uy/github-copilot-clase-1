@@ -2,9 +2,7 @@
 // Objetivo: Usar la sugerencia de Copilot para completar la función calcularPromedio.
 
 function calcularPromedio(numeros) {
-  //escribe el resto de la función usando Cop
-    
-          
+  //escribe el resto de la función usando Copilot
 
 }
 
